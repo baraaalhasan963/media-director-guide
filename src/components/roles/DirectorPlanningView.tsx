@@ -42,7 +42,7 @@ export const DirectorPlanningView: React.FC<DirectorPlanningViewProps> = ({ topi
       />
 
       {activeTopic && (
-        <div key={activeTopic.id} className="bg-white border-2 border-[#134F47]/20 rounded-2xl p-5 sm:p-7 shadow-sm space-y-6 animate-tab-enter">
+        <div key={activeTopic.id} className="bg-white border border-[#134F47]/15 sm:border-2 sm:border-[#134F47]/20 rounded-xl sm:rounded-2xl p-3.5 sm:p-7 shadow-xs space-y-5 sm:space-y-6 animate-tab-enter">
           <div className="flex items-center justify-between pb-4 border-b border-[#134F47]/15">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-xl bg-[#134F47] flex items-center justify-center text-[#FFF4E0] font-black text-base shadow-sm">

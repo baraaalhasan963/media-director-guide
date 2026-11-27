@@ -81,8 +81,8 @@ export const App: React.FC = () => {
       </div>
 
       {/* Main Content Area */}
-      <main className="max-w-6xl w-full mx-auto px-4 md:px-6 py-6 flex-1">
-        <article className="bg-white border border-[#134F47]/15 rounded-3xl shadow-xl p-5 sm:p-7 md:p-9 relative">
+      <main className="max-w-6xl w-full mx-auto px-2 sm:px-4 md:px-6 py-3 sm:py-6 flex-1">
+        <article className="bg-white border border-[#134F47]/15 rounded-2xl sm:rounded-3xl shadow-md sm:shadow-xl p-3 sm:p-7 md:p-9 relative">
           {/* Subtle Watermark Emblem (Isolated in clipped overlay to preserve sticky positioning) */}
           <div className="absolute inset-0 overflow-hidden rounded-3xl pointer-events-none" aria-hidden="true">
             <img 

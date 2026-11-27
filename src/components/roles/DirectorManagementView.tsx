@@ -54,7 +54,7 @@ export const DirectorManagementView: React.FC<DirectorManagementViewProps> = ({ 
       />
 
       {selectedId === 'dir-1-overview' ? (
-        <div key="dir-1-overview" className="bg-white border-2 border-[#134F47]/20 rounded-2xl p-5 sm:p-7 shadow-sm space-y-6 text-right animate-tab-enter">
+        <div key="dir-1-overview" className="bg-white border border-[#134F47]/15 sm:border-2 sm:border-[#134F47]/20 rounded-xl sm:rounded-2xl p-3.5 sm:p-7 shadow-xs space-y-5 sm:space-y-6 text-right animate-tab-enter">
           {/* Overview Intro */}
           <div className="p-4 sm:p-5 rounded-2xl bg-[#134F47]/5 border-r-4 border-[#134F47] space-y-2">
             <h2 className="text-lg sm:text-xl font-black text-[#134F47] flex items-center gap-2">
@@ -135,7 +135,7 @@ export const DirectorManagementView: React.FC<DirectorManagementViewProps> = ({ 
               بوصلة القرار السريع (إذا واجهت موقفاً يومياً)
             </h3>
             <div className="overflow-x-auto rounded-xl border border-[#134F47]/20 shadow-xs">
-              <table className="w-full text-right text-xs sm:text-sm">
+              <table className="w-full text-right text-xs sm:text-sm min-w-[540px]">
                 <thead className="bg-[#134F47] text-[#FFF4E0]">
                   <tr>
                     <th className="py-3 px-4 font-black border-l border-white/10">الموقف أو التحدي</th>
@@ -184,7 +184,7 @@ export const DirectorManagementView: React.FC<DirectorManagementViewProps> = ({ 
           </div>
         </div>
       ) : activeTopic ? (
-        <div key={activeTopic.id} className="bg-white border-2 border-[#134F47]/20 rounded-2xl p-5 sm:p-7 shadow-sm space-y-6 animate-tab-enter">
+        <div key={activeTopic.id} className="bg-white border border-[#134F47]/15 sm:border-2 sm:border-[#134F47]/20 rounded-xl sm:rounded-2xl p-3.5 sm:p-7 shadow-xs space-y-5 sm:space-y-6 animate-tab-enter">
           <div className="flex items-center justify-between pb-4 border-b border-[#134F47]/15">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-xl bg-[#134F47] flex items-center justify-center text-[#FFF4E0] font-black text-base shadow-sm">

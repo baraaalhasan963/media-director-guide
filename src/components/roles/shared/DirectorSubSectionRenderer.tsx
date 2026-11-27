@@ -104,7 +104,7 @@ export const DirectorSubSectionRenderer: React.FC<DirectorSubSectionRendererProp
 
         {subSec.table && (
           <div className="overflow-x-auto my-4 rounded-xl border border-[#134F47]/20 shadow-xs">
-            <table className="w-full text-right text-xs sm:text-sm">
+            <table className="w-full text-right text-xs sm:text-sm min-w-[540px]">
               <thead className="bg-[#134F47] text-[#FFF4E0] font-black">
                 <tr>
                   {subSec.table.headers.map((h, i) => (

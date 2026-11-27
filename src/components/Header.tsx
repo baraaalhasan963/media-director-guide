@@ -111,20 +111,20 @@ export const Header: React.FC<HeaderProps> = ({
         {/* Left: Role Badge and Search / Drawer */}
         <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
           
-          {/* Active Role Badge */}
+          {/* Active Role Badge (36x36 on mobile to match adjacent buttons, expands on desktop) */}
           <div
-            className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-[#FFF4E0] text-[#134F47] text-xs font-black shadow-xs border border-[#FFF4E0] select-none"
+            className="w-9 h-9 sm:w-auto sm:px-3 sm:py-1.5 rounded-lg bg-[#FFF4E0] text-[#134F47] text-xs font-black shadow-xs border border-[#FFF4E0] flex items-center justify-center gap-1.5 select-none flex-shrink-0"
             title="مدير المكتب الإعلامي"
           >
-            <UserRound className="w-4 h-4 text-[#71122B]" />
-            <span className="hidden sm:inline">مدير المكتب الإعلامي</span>
+            <UserRound className="w-4 h-4 text-[#71122B] flex-shrink-0" />
+            <span className="hidden sm:inline whitespace-nowrap">مدير المكتب الإعلامي</span>
           </div>
 
           {/* Admin PIN Manager Button (if provided) */}
           {currentRole === 'admin' && onOpenAdminPins && (
             <button
               onClick={onOpenAdminPins}
-              className="w-9 h-9 flex items-center justify-center rounded-lg bg-[#E85B0D] hover:bg-[#E85B0D]/80 text-white transition-all shadow-xs"
+              className="w-9 h-9 flex items-center justify-center rounded-lg bg-[#E85B0D] hover:bg-[#E85B0D]/80 text-white transition-all shadow-xs flex-shrink-0"
               title="إدارة وتوليد رموز PIN"
               aria-label="إدارة رموز PIN"
             >
@@ -135,7 +135,7 @@ export const Header: React.FC<HeaderProps> = ({
           {/* Search Icon */}
           <button
             onClick={onOpenSearch}
-            className="w-9 h-9 flex items-center justify-center rounded-lg bg-white/10 hover:bg-[#E85B0D]/30 text-[#FFF4E0] border border-white/15 transition-all shadow-xs"
+            className="w-9 h-9 flex items-center justify-center rounded-lg bg-white/10 hover:bg-[#E85B0D]/30 text-[#FFF4E0] border border-white/15 transition-all shadow-xs flex-shrink-0"
             title="بحث فوري (Ctrl + F)"
             aria-label="بحث فوري"
           >
@@ -146,7 +146,7 @@ export const Header: React.FC<HeaderProps> = ({
           {(isFullReference || currentRole === 'director') && (
             <button
               onClick={onToggleDrawer}
-              className="w-9 h-9 flex items-center justify-center rounded-lg bg-white/10 hover:bg-white/20 text-white border border-white/20 transition-all md:hidden"
+              className="w-9 h-9 flex items-center justify-center rounded-lg bg-white/10 hover:bg-white/20 text-white border border-white/20 transition-all md:hidden flex-shrink-0"
               title="القائمة الجانبية"
               aria-label="القائمة الجانبية"
             >

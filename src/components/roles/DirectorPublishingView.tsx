@@ -113,7 +113,7 @@ const RenderPublishingSubSectionList: React.FC<{ data: ProductionSubSection[]; i
         {/* Table (if any, like schedule table in 3.14) */}
         {subSec.table && (
           <div className="overflow-x-auto my-4 rounded-xl border border-[#134F47]/20 shadow-xs">
-            <table className="w-full text-right text-xs sm:text-sm">
+            <table className="w-full text-right text-xs sm:text-sm min-w-[540px]">
               <thead className="bg-[#134F47] text-[#FFF4E0] font-black">
                 <tr>
                   {subSec.table.headers.map((h, i) => (
@@ -203,7 +203,7 @@ export const DirectorPublishingView: React.FC<DirectorPublishingViewProps> = ({ 
 
       {/* Active Sub-tab Content Card */}
       {activeTopic && (
-        <div key={activeTopic.id} className="bg-white border-2 border-[#134F47]/20 rounded-2xl p-5 sm:p-7 shadow-sm space-y-6 animate-tab-enter">
+        <div key={activeTopic.id} className="bg-white border border-[#134F47]/15 sm:border-2 sm:border-[#134F47]/20 rounded-xl sm:rounded-2xl p-3.5 sm:p-7 shadow-xs space-y-5 sm:space-y-6 animate-tab-enter">
           {/* Card Header */}
           <div className="flex items-center justify-between pb-4 border-b border-[#134F47]/15">
             <div className="flex items-center gap-3">

@@ -42,8 +42,8 @@ export const TemplateCopyCard: React.FC<TemplateCopyCardProps> = ({ template }) 
   };
 
   return (
-    <div className="p-4 sm:p-5 rounded-2xl border-2 border-[#134F47]/20 bg-gradient-to-b from-white to-[#FFF4E0]/30 space-y-3.5 shadow-xs">
-      <div className="flex flex-wrap items-start justify-between gap-3 pb-3 border-b border-[#134F47]/10">
+    <div className="p-3.5 sm:p-5 rounded-xl sm:rounded-2xl border border-[#134F47]/15 sm:border-2 sm:border-[#134F47]/20 bg-gradient-to-b from-white to-[#FFF4E0]/30 space-y-3.5 shadow-xs">
+      <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 pb-3 border-b border-[#134F47]/10">
         <div className="space-y-1">
           <h4 className="text-sm sm:text-base font-black text-[#134F47] flex items-center gap-2">
             <FileSpreadsheet className="w-4 h-4 text-[#E85B0D] flex-shrink-0" />
@@ -55,7 +55,7 @@ export const TemplateCopyCard: React.FC<TemplateCopyCardProps> = ({ template }) 
         <button
           type="button"
           onClick={handleCopy}
-          className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer flex-shrink-0 ${
+          className={`flex items-center justify-center gap-1.5 px-3 py-2 sm:py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer w-full sm:w-auto flex-shrink-0 ${
             copied
               ? 'bg-[#134F47] text-[#FFF4E0]'
               : 'bg-[#FFF4E0] text-[#134F47] border border-[#134F47]/20 hover:border-[#E85B0D] hover:text-[#E85B0D]'
